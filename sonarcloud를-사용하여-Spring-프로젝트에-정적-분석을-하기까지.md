@@ -1,5 +1,5 @@
 작성자 : kukim
 
-이슈 : https://github.com/jjik-muk/sikdorak/issues/45
+이슈링크 : https://github.com/jjik-muk/sikdorak/issues/45
 
-docs :  https://kukim.tistory.com/157
+문서링크 :  https://kukim.tistory.com/157
