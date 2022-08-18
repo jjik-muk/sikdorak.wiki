@@ -1,6 +1,7 @@
 문서링크 :  https://kukim.tistory.com/157
+작성자 : kukim
 
-목차
+### 목차
 - 상황, 사건의 개요
 - 재발 방지를 위한 조치 항목
 - 정적 코드 분석이란?
@@ -11,7 +12,7 @@
 
 ---
 
-본문 내용 중
+### 본문 내용 중
 
 문제점
 
@@ -27,7 +28,5 @@
 
 
 ---
-
-작성자 : kukim
 
 이슈링크 : https://github.com/jjik-muk/sikdorak/issues/45
