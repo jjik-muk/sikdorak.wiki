@@ -1,6 +1,8 @@
 문서링크 : https://jwkim96.tistory.com/275
 
-목차
+작성자 : jay
+
+### 목차
 - 계기
 - 문제상황
 - 해결
@@ -8,7 +10,7 @@
 
 ---
 
-본문 내용 중
+### 본문 내용 중
 
 ![image](https://user-images.githubusercontent.com/57086195/185387025-ad2ce56f-d436-4653-94b6-e35bd7c950e3.png)
 
@@ -22,6 +24,5 @@ M1 맥북 기본형 기준
 
 ---
 
-작성자 : jay
 
 이슈링크 : https://github.com/jjik-muk/sikdorak/issues/52
