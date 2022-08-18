@@ -1,3 +1,4 @@
 ### BE
 - [의사 결정 - 정적 코드 분석 도구 도입](https://github.com/jjik-muk/sikdorak/wiki/sonarcloud%EB%A5%BC-%EC%82%AC%EC%9A%A9%ED%95%98%EC%97%AC-Spring-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8%EC%97%90-%EC%A0%95%EC%A0%81-%EB%B6%84%EC%84%9D%EC%9D%84-%ED%95%98%EA%B8%B0%EA%B9%8C%EC%A7%80)
+- [의사 결정 - GitHub Issues 대신에 Jira 도입](https://github.com/jjik-muk/sikdorak/wiki/GitHub-Issues-%EB%8C%80%EC%8B%A0%EC%97%90-Jira%EB%A5%BC-%EC%82%AC%EC%9A%A9%ED%95%98%EA%B2%8C-%EB%90%9C-%EC%9D%B4%EC%9C%A0%EC%99%80-%ED%9B%84%EA%B8%B0)
 - [성능 개선 - TestContainers 재사용](https://github.com/jjik-muk/sikdorak/wiki/TestContainer-%EC%9E%AC%EC%82%AC%EC%9A%A9%ED%95%98%EC%97%AC-%EC%84%B1%EB%8A%A5-%ED%96%A5%EC%83%81%EC%8B%9C%ED%82%A4%EA%B8%B0)
