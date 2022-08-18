@@ -1,3 +1,5 @@
+문서링크 :  https://kukim.tistory.com/157
+
 문제점
 
 - BE팀 공통 컨벤션 체크를 손으로 한다
@@ -16,5 +18,3 @@
 작성자 : kukim
 
 이슈링크 : https://github.com/jjik-muk/sikdorak/issues/45
-
-문서링크 :  https://kukim.tistory.com/157
