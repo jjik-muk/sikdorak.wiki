@@ -1,4 +1,5 @@
 문서링크 : https://sikdorak-test.herokuapp.com/docs/index.html
+작성자 : 포키, jay, kukim
 
 ---
 
