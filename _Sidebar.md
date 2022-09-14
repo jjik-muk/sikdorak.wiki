@@ -9,3 +9,4 @@
 
 ### common 👫
 - [아키텍처 - 프로젝트 배포](https://github.com/jjik-muk/sikdorak/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EB%B0%B0%ED%8F%AC-%EC%95%84%ED%82%A4%ED%85%8D%EC%B2%98)
+- [아키텍처 - 프론트엔드 CI/CD]
