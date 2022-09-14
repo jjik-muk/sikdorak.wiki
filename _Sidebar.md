@@ -8,3 +8,4 @@
 - [튜토리얼 - FE/BE 서비스에 서브 도메인 네임 연결하기](https://github.com/jjik-muk/sikdorak/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8%EC%97%90-%EB%8F%84%EB%A9%94%EC%9D%B8-%EB%84%A4%EC%9E%84-%EC%97%B0%EA%B2%B0%ED%95%98%EA%B8%B0(%EC%84%9C%EB%B8%8C-%EB%8F%84%EB%A9%94%EC%9D%B8))
 
 ### common 👫
+- [아키텍처 - 프로젝트 배포](https://github.com/jjik-muk/sikdorak/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EB%B0%B0%ED%8F%AC-%EC%95%84%ED%82%A4%ED%85%8D%EC%B2%98)
