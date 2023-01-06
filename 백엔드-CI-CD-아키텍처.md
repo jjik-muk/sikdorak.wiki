@@ -18,4 +18,4 @@
 2.3 ECS에 Deploy 합니다.  
 +) CD 결과를 알림을 메신저(Discord)에 전송합니다.   
 
-<img width="947" alt="image" src="https://user-images.githubusercontent.com/57086195/189293173-9fe7cad3-5c0d-440f-9dc3-3d84b4278556.png">
+![백엔드-cicd](https://user-images.githubusercontent.com/57086195/189566094-806615a8-4b6d-48d3-b7cb-6363aba1b530.png)
